@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edith Galván | Ingeniera de Software & Project Manager</title>
+    <!-- Tipografía: Lora (toque editorial/literario) + Inter (limpieza técnica) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <nav>
+        <a href="#about" class="logo">Maria Edith Galvan Perez<span>.</span></a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about" class="nav-link">Sobre mí</a></li>
+            <li><a href="#certifications" class="nav-link">Certificaciones</a></li>
+            <li><a href="#skills" class="nav-link">Habilidades</a></li>
+            <li><a href="#projects" class="nav-link">Proyectos</a></li>
+            <li><a href="#more-about" class="nav-link">Perfil Personal</a></li>
+            <li><a href="#contact" class="nav-link">Contacto</a></li>
+        </ul>
+        <button class="burger-menu" id="burger-menu" aria-label="Menú">
+            <ion-icon name="menu-outline"></ion-icon>
+        </button>
+    </nav>
+
+    <!-- HERO / SOBRE MÍ -->
+    <section class="hero" id="about">
+        <div class="hero-img-wrapper">
+            <img src="assets/image/27.jpeg" alt="Edith Galván Pérez" class="hero-img" loading="lazy">
+        </div>
+        <div>
+            <span class="hero-badge">
+                <ion-icon name="checkmark-circle"></ion-icon> Disponible para oportunidades Remotas e Híbridas
+            </span>
+            <h1 class="hero-title">Hola, soy Edith Galván</h1>
+            <p class="hero-subtitle">Ingeniera de Software & Certified Google Project Manager</p>
+            
+            <p class="bio-text">
+                Recién egresada de Ingeniería de Software por la <strong>Universidad Autónoma de Querétaro (UAQ)</strong> y certificada en Gestión de Proyectos por Google. Mi enfoque combina una base técnica sólida con metodologías ágiles para liderar el ciclo de vida completo de productos digitales.
+            </p>
+            <p class="bio-text">
+                A lo largo de mi formación he desarrollado aplicaciones móviles nativas en Android (Kotlin), plataformas web responsivas (React Native Web, PHP) y sistemas IoT integrados en la nube. Como buena lectora y desarrolladora, disfruto tanto analizar los detalles de una buena historia como estructurar soluciones intuitivas y escalables.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    <ion-icon name="folder-open-outline"></ion-icon> Ver Proyectos
+                </a>
+                <a href="https://www.linkedin.com/in/galvanedith/" target="_blank" class="btn btn-outline">
+                    <ion-icon name="logo-linkedin"></ion-icon> LinkedIn
+                </a>
+                <a href="https://github.com/edith910" target="_blank" class="btn btn-outline">
+                    <ion-icon name="logo-github"></ion-icon> GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICACIONES DESTACADAS -->
+    <section id="certifications">
+        <div class="section-header">
+            <span class="section-tag">01 — Formación Continua</span>
+            <h2 class="section-title">Certificaciones Destacadas</h2>
+        </div>
+
+        <div class="cert-grid">
+            <div class="cert-card featured">
+                <div>
+                    <p class="cert-issuer">Google / Coursera • 2026</p>
+                    <h3 class="cert-title">Google Project Management: Professional Certificate</h3>
+                    <p class="cert-desc">
+                        Especialización en metodologías Ágiles (Scrum), planificación de proyectos, gestión de riesgos, presupuestos, documentación (Project Charter, RACI) y comunicación efectiva con stakeholders.
+                    </p>
+                </div>
+                <a href="https://www.coursera.org/account/accomplishments/professional-cert/A23SCASQWRII" target="_blank" class="cert-link">
+                    Verificar credencial <ion-icon name="open-outline"></ion-icon>
+                </a>
+            </div>
+
+            <div class="cert-card">
+                <div>
+                    <p class="cert-issuer">AWS Academy • 2025</p>
+                    <h3 class="cert-title">AWS Academy Graduate – Cloud Foundations</h3>
+                    <p class="cert-desc">
+                        Fundamentos de arquitectura en la nube, servicios principales de Amazon Web Services, seguridad, redes y modelos de implementación escalables.
+                    </p>
+                </div>
+                <span class="cert-link cert-completed">
+                    <ion-icon name="ribbon-outline"></ion-icon> Credencial completada (20 hrs)
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="skills">
+        <div class="section-header">
+            <span class="section-tag">02 — Stack & Metodologías</span>
+            <h2 class="section-title">Habilidades Técnicas y de Gestión</h2>
+        </div>
+
+        <div class="skills-grid">
+            <!-- Gestión de Proyectos -->
+            <div class="skill-category">
+                <h3><ion-icon name="clipboard-outline"></ion-icon> Gestión y Metodologías</h3>
+                <div class="skill-tags">
+                    <span class="skill-pill">Scrum / Agile</span>
+                    <span class="skill-pill">Kanban</span>
+                    <span class="skill-pill">Gestión de Riesgos</span>
+                    <span class="skill-pill">Jira & Trello</span>
+                    <span class="skill-pill">Documentación SDLC</span>
+                    <span class="skill-pill">Comunicación Stakeholders</span>
+                </div>
+            </div>
+
+            <!-- Desarrollo Web y Móvil -->
+            <div class="skill-category">
+                <h3><ion-icon name="code-slash-outline"></ion-icon> Desarrollo Web y Móvil</h3>
+                <div class="skill-tags">
+                    <span class="skill-pill">
+                        <img src="assets/icons/icons8-html-5.svg" alt="HTML5"> HTML5
+                    </span>
+                    <span class="skill-pill">
+                        <img src="assets/icons/icons8-css3.svg" alt="CSS3"> CSS3
+                    </span>
+                    <span class="skill-pill">
+                        <img src="assets/icons/icons8-bootstrap.svg" alt="Bootstrap"> Bootstrap
+                    </span>
+                    <span class="skill-pill">
+                        <img src="assets/icons/icons8-javascript.svg" alt="JavaScript"> JavaScript
+                    </span>
+                    <span class="skill-pill">
+                        <img src="assets/icons/icons8-react-native.svg" alt="React Native"> React Native
+                    </span>
+                    <span class="skill-pill">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" alt="Android Studio"> Android / Kotlin
+                    </span>
+                </div>
+            </div>
+
+            <!-- Backend, Nube y Datos -->
+            <div class="skill-category">
+                <h3><ion-icon name="server-outline"></ion-icon> Lenguajes, Nube y Datos</h3>
+                <div class="skill-tags">
+                    <span class="skill-pill">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"> Python
+                    </span>
+                    <span class="skill-pill">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server"> SQL Server / MySQL
+                    </span>
+                    <span class="skill-pill">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase"> Firebase
+                    </span>
+                    <span class="skill-pill">AWS Cloud</span>
+                    <span class="skill-pill">C++ / Arduino IoT</span>
+                </div>
+            </div>
+
+            <!-- Diseño y Herramientas -->
+            <div class="skill-category">
+                <h3><ion-icon name="color-palette-outline"></ion-icon> Diseño y Control de Versiones</h3>
+                <div class="skill-tags">
+                    <span class="skill-pill">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma"> Figma (UI/UX)
+                    </span>
+                    <span class="skill-pill">
+                        <img src="assets/icons/icons8-git.svg" alt="Git"> Git / GitHub
+                    </span>
+                    <span class="skill-pill">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" alt="Unity"> Unity 2D/3D
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS (3 PROYECTOS SELECCIONADOS) -->
+    <section id="projects">
+        <div class="section-header">
+            <span class="section-tag">03 — Portafolio</span>
+            <h2 class="section-title">Proyectos Destacados</h2>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Proyecto 1: Prácticas Profesionales -->
+            <article class="project-card">
+                <img src="assets/image/laloma.png" alt="Portal de Vacaciones PWA - La Loma" loading="lazy" class="project-pic">
+                <div class="project-content">
+                    <span class="project-role">Prácticas Profesionales • Full-Stack & Gestión de Flujos</span>
+                    <h3 class="project-title">PWA de Gestión Vacacional – La Loma</h3>
+                    <p class="project-details">
+                        Aplicación Web Progresiva instalable con soporte <em>offline</em> (Service Workers e IndexedDB) que automatiza de extremo a extremo la solicitud y aprobación de vacaciones en 5 rutas jerárquicas departamentales. Integra cálculo automático de saldos bajo algoritmo FIFO conforme a la LFT, notificaciones en tiempo real y emisión de comprobantes PDF para Recursos Humanos.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">PWA / Service Workers</span>
+                        <span class="tech-tag">Firebase Firestore</span>
+                        <span class="tech-tag">Algoritmo FIFO</span>
+                        <span class="tech-tag">EmailJS</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-link project-private">
+                            <ion-icon name="lock-closed-outline"></ion-icon> Repositorio Privado
+                        </span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Proyecto 2: Servicio Social ARCUN -->
+            <article class="project-card">
+                <img src="assets/image/arcu.jpeg" alt="Aplicación Móvil ARCUN" loading="lazy" class="project-pic">
+                <div class="project-content">
+                    <span class="project-role">Desarrollo Móvil & Implementación</span>
+                    <h3 class="project-title">Aplicación Móvil – ARCUN (UAQ)</h3>
+                    <p class="project-details">
+                        Solución nativa desarrollada para digitalizar bitácoras en el Área Cunícola de la UAQ, eliminando al 100% la pérdida de registros operativos y generando estadísticas en tiempo real. Incluyó levantamiento de requerimientos y capacitación a usuarios finales.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Kotlin</span>
+                        <span class="tech-tag">Android Studio</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Gestión de Alcance</span>
+                    </div>
+                    <div class="project-links">
+                        <span class="project-link project-private">
+                            <ion-icon name="shield-checkmark-outline"></ion-icon> Proyecto Institucional (Uso Interno)
+                        </span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Proyecto 3: Denuncias Anónimas -->
+            <article class="project-card">
+                <img src="assets/image/denun.jpeg" alt="Plataforma Web Voces Unidas" loading="lazy" class="project-pic">
+                <div class="project-content">
+                    <span class="project-role">Desarrollo Full-Stack & Curación de Datos</span>
+                    <h3 class="project-title">Plataforma Web de Denuncias y Apoyo</h3>
+                    <p class="project-details">
+                        Aplicación web responsiva diseñada para gestionar reportes de forma segura y conectar a usuarios con un directorio verificado de psicólogos profesionales, aplicando estrictos criterios de privacidad y consentimiento de datos.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React Native Web</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">UI/UX</span>
+                        <span class="tech-tag">Privacidad de Datos</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/edith910/VocesUnidasWeb" target="_blank" class="project-link">
+                            <ion-icon name="logo-github"></ion-icon> Ver Código
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- MÁS SOBRE MÍ -->
+    <section id="more-about">
+        <div class="section-header">
+            <span class="section-tag">04 — Detrás del Código</span>
+            <h2 class="section-title">Más sobre mí</h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-item">
+                <div class="about-icon"><ion-icon name="location-outline"></ion-icon></div>
+                <p>Originaria de <strong>San Miguel de Allende, Gto.</strong> y egresada de la Universidad Autónoma de Querétaro, ciudad donde resido actualmente.</p>
+            </div>
+            <div class="about-item">
+                <div class="about-icon"><ion-icon name="book-outline"></ion-icon></div>
+                <p>Apasionada por la <strong>lectura</strong>, la música y el aprendizaje constante; encuentro en los libros una fuente de perspectiva, empatía y claridad para resolver problemas.</p>
+            </div>
+            <div class="about-item">
+                <div class="about-icon"><ion-icon name="heart-outline"></ion-icon></div>
+                <p>Comprometida con el impacto social de la tecnología, colaborando activamente en la digitalización de procesos para el <strong>ARCUN (UAQ)</strong>.</p>
+            </div>
+            <div class="about-item">
+                <div class="about-icon"><ion-icon name="walk-outline"></ion-icon></div>
+                <p>Valoro los vínculos cercanos con mi familia y mis amigos, mantengo el equilibrio saliendo a correr al aire libre y explorando rincones tranquilos.</p>
+            </div>
+        </div>
+
+        <!-- Nota editorial sutil -->
+        <blockquote class="editorial-quote">
+            “Tanto en un buen libro como en un buen software, cada capítulo cobra sentido cuando existe estructura, propósito y atención al detalle.”
+        </blockquote>
+    </section>
+
+    <!-- CONTACTO / FOOTER -->
+    <footer id="contact">
+        <h2>¿Escribimos el siguiente proyecto juntos?</h2>
+        <p>
+            Estoy abierta a oportunidades como <strong>Ingeniera de Software Junior</strong>, <strong>Project Manager Junior</strong> en roles presenciales, híbridos o modalidad 100% remota.
+        </p>
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/galvanedith/" target="_blank" class="social-btn" aria-label="LinkedIn">
+                <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+            <a href="https://github.com/edith910" target="_blank" class="social-btn" aria-label="GitHub">
+                <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a href="mailto:perezedith173@gmail.com" class="social-btn" aria-label="Correo electrónico">
+                <ion-icon name="mail-outline"></ion-icon>
+            </a>
+            <a href="https://www.instagram.com/_m.edith1/" target="_blank" class="social-btn" aria-label="Instagram">
+                <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+        </div>
+
+        <div class="copyright">
+            © 2026 Maria Edith Galván Pérez • Querétaro, México
+        </div>
+    </footer>
+
+    <!-- BOTÓN SUBIR -->
+    <button class="scroll-up" id="scroll-up" aria-label="Volver arriba">
+        <ion-icon name="arrow-up-outline"></ion-icon>
+    </button>
+
+    <!-- SCRIPTS -->
+    <script>
+        const burger = document.getElementById('burger-menu');
+        const navLinks = document.getElementById('nav-links');
+
+        burger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        const scrollUp = document.getElementById('scroll-up');
+        scrollUp.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
